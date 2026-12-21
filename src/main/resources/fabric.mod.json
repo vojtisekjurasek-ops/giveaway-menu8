@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "giveawaymenu",
+  "version": "${version}",
+  "name": "Giveaway Menu",
+  "description": "Menu pro vyber minihry do giveaway (TikTok live).",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["cz.giveawaymenu.GiveawayMenu"],
+    "client": ["cz.giveawaymenu.client.GiveawayMenuClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
